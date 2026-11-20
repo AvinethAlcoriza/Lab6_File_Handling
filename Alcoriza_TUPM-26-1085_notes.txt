@@ -1,0 +1,5 @@
+Student: Alcoriza
+Student ID: TUPM-26-1085
+Seed digit: 5
+ID sum: 22
+Verification value: 181

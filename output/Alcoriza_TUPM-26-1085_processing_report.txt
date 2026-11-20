@@ -1,0 +1,12 @@
+PYTHON FILE-HANDLING PROCESSING REPORT
+--------------------------------------
+Last Name: Alcoriza
+Student ID: TUPM-26-1085
+Seed Digit: 5
+ID Sum: 22
+Verification Value: 181
+DatasetSample Size: 72
+Valid Records: 72
+Average Global Active Power: 4.044
+JSON File: Alcoriza_TUPM-26-1085_record.json
+Backup File: Alcoriza_TUPM-26-1085_record.csv
